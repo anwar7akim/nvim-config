@@ -1,0 +1,2 @@
+# Ignore lazy.nvim plugin installs - each machine downloads its own
+lazy-lock.json
